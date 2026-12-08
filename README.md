@@ -57,8 +57,8 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 
 ## Developed By
 
-## Name: Tamil Pavalan M    
-## Reg. No: 212223110058
+## Name: Sasinthara S   
+## Reg. No: 212223110045
 
 ## Program 
 ```
@@ -112,7 +112,7 @@ plt.show()
 
 ## Output
 
-<img width="291" height="202" alt="image" src="https://github.com/user-attachments/assets/29b6bc93-f6ff-4d8d-881a-6a6a50fa9689" />
+<img width="245" height="168" alt="download" src="https://github.com/user-attachments/assets/f0998cc7-7eaa-4022-9fd4-9a533c4b6eb8" />
 
 ### Global Thresholding
 
@@ -121,7 +121,7 @@ plt.show()
 - A fixed threshold value is used for segmentation.
 - Pixels are classified as foreground or background.
 
-<img width="297" height="203" alt="image" src="https://github.com/user-attachments/assets/3176a17e-23b4-4f98-bbab-60ba06c05ea1" />
+<img width="245" height="168" alt="download" src="https://github.com/user-attachments/assets/4554a971-b187-4ade-8e38-e50d9d7185da" />
 
 ### Adaptive Thresholding
 
@@ -131,7 +131,7 @@ plt.show()
 - Threshold values vary across different regions of the image.
 - Suitable for images with uneven illumination.
 
-<img width="290" height="197" alt="image" src="https://github.com/user-attachments/assets/014cdb51-cf93-4f8c-b049-f4fa0dbd5ee6" />
+<img width="245" height="168" alt="download" src="https://github.com/user-attachments/assets/f625fddc-02f0-44bc-8ff6-77cdcf80e66c" />
 
 ### Otsu's Thresholding
 
@@ -140,7 +140,7 @@ plt.show()
 - Optimal threshold value is calculated automatically.
 - Produces improved segmentation for bimodal histograms.
 
-<img width="383" height="252" alt="image" src="https://github.com/user-attachments/assets/913b1de3-986e-4969-a307-96b957b22d35" />
+<img width="317" height="208" alt="download" src="https://github.com/user-attachments/assets/9c4ddd87-2f10-43af-8cd8-17a8783b94b6" />
 
 ## Result
 
